@@ -1,5 +1,3 @@
-# Tools
-
 Some noteworthy tools are:
  - [less](http://lesscss.org/) to generate CSS
  - [jade](http://jade-lang.com/) to generate HTML
