@@ -1,4 +1,3 @@
-# Project structure
 The folder structure for the frontend looks something like this (excluding `node_modules`):
 ```
 serpent/
